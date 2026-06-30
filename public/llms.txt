@@ -1,0 +1,12 @@
+# October Pharma
+
+> Egyptian pharmaceutical company committed to better health for every family through quality pharmaceutical, herbal, food supplement, and cosmeceutical products.
+
+## Pages
+
+- [Home](/): Overview of October Pharma, our mission, and featured products.
+- [Who We Are](/who-we-are): Company history, vision, values, and social responsibility.
+- [Products](/products): Pharmaceutical, herbal, food supplement, and cosmeceutical product lines.
+- [Leadership](/leadership): Board of directors and executive leadership team.
+- [Investor Relations](/investor-relations): Financial highlights and investor information.
+- [Contact](/contact): Get in touch with October Pharma.

@@ -1,0 +1,246 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Fonts — served locally from CDN. */
+@font-face {
+  font-family: "Helvetica Neue LT Std";
+  src: url("/__l5e/assets-v1/7177b765-3f08-41d4-b6a7-6c8738f582be/Helvetica-Neue-LT-Std-97-Black-Condensed.ttf") format("truetype");
+  font-weight: 900;
+  font-stretch: condensed;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("/__l5e/assets-v1/12c9da3f-02e3-48d1-b257-162588adbf51/Roboto-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("/__l5e/assets-v1/daea7297-096c-4d70-a323-1177f029664c/Roboto-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("/__l5e/assets-v1/1310bee8-f24d-4507-a793-665ae05c7984/Roboto-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("/__l5e/assets-v1/c04c311c-7849-490e-99e7-64cd743cca5a/Roboto-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("/__l5e/assets-v1/de0d753c-48df-4b82-9d98-1066412f8111/Roboto-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "GE Dinar One";
+  src: url("/__l5e/assets-v1/2717d84c-1a64-4ec6-942a-a1ea440a13da/GE-Dinar-One-Regular.otf") format("opentype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-sky: var(--brand-sky);
+  --color-brand-navy: var(--brand-navy);
+  --color-brand-beige: var(--brand-beige);
+  --font-display: "Helvetica Neue LT Std", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-sans: "Roboto", system-ui, sans-serif;
+}
+
+:root {
+  --radius: 0.5rem;
+  --background: #ffffff;
+  --foreground: #414042;
+  --card: #ffffff;
+  --card-foreground: #414042;
+  --popover: #ffffff;
+  --popover-foreground: #414042;
+  --primary: #aa1d38;
+  --primary-foreground: #ffffff;
+  --secondary: #ede7dd;
+  --secondary-foreground: #414042;
+  --muted: #f4f1ec;
+  --muted-foreground: #565656;
+  --accent: #52bfee;
+  --accent-foreground: #ffffff;
+  --destructive: #aa1d38;
+  --destructive-foreground: #ffffff;
+  --border: #dddddd;
+  --input: #dddddd;
+  --ring: #045aaa;
+  --brand: #aa1d38;
+  --brand-foreground: #ffffff;
+  --brand-dark: #414042;
+  --brand-blue: #045aaa;
+  --brand-sky: #52bfee;
+  --brand-navy: #1d3e76;
+  --brand-beige: #ede7dd;
+  --gradient-hero: linear-gradient(135deg, #1d3e76 0%, #11619d 20%, #0489c8 40%, #0096d7 55%, #55b3e1 80%, #a0ceeb 100%);
+  --gradient-brand: linear-gradient(90deg, #414042 0%, #67333e 50%, #aa1d38 100%);
+  --gradient-red: linear-gradient(135deg, #aa1d38 0%, #7a1428 100%);
+}
+
+.dark {
+  --background: #1a1a1c;
+  --foreground: #ede7dd;
+  --card: #232325;
+  --card-foreground: #ede7dd;
+  --popover: #232325;
+  --popover-foreground: #ede7dd;
+  --primary: #aa1d38;
+  --primary-foreground: #ffffff;
+  --secondary: #2a2a2c;
+  --secondary-foreground: #ede7dd;
+  --muted: #2a2a2c;
+  --muted-foreground: #aaaaaa;
+  --accent: #52bfee;
+  --accent-foreground: #ffffff;
+  --destructive: #aa1d38;
+  --destructive-foreground: #ffffff;
+  --border: rgba(255,255,255,0.12);
+  --input: rgba(255,255,255,0.16);
+  --ring: #52bfee;
+  --brand: #aa1d38;
+  --brand-foreground: #ffffff;
+  --brand-dark: #ede7dd;
+  --brand-blue: #045aaa;
+  --brand-sky: #52bfee;
+  --brand-navy: #1d3e76;
+  --brand-beige: #ede7dd;
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: #ffffff;
+    background-image: linear-gradient(180deg, #ffffff 0%, #ede7dd 100%);
+    background-attachment: fixed;
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+    font-weight: 700;
+  }
+
+  /* Arabic / RTL typography and layout */
+  html[dir="rtl"] {
+    font-family: "GE Dinar One", "Cairo", "Tajawal", system-ui, sans-serif;
+  }
+  html[dir="rtl"] body {
+    font-family: "GE Dinar One", "Cairo", "Tajawal", system-ui, sans-serif;
+    line-height: 1.9;
+    text-align: right;
+    letter-spacing: 0;
+  }
+  html[dir="rtl"] h1,
+  html[dir="rtl"] h2,
+  html[dir="rtl"] h3,
+  html[dir="rtl"] h4,
+  html[dir="rtl"] h5,
+  html[dir="rtl"] h6,
+  html[dir="rtl"] .font-display {
+    font-family: "GE Dinar One", "Cairo", "Tajawal", system-ui, sans-serif;
+    letter-spacing: 0;
+    line-height: 1.4;
+    font-weight: 800;
+  }
+  /* Arabic headline line-height matches the English layout */
+  html[dir="rtl"] .headline-xl {
+    font-size: clamp(3rem, 7vw, 6rem);
+    line-height: 0.95;
+  }
+  html[dir="rtl"] .headline-lg {
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+    line-height: 1.2;
+  }
+  html[dir="rtl"] p,
+  html[dir="rtl"] li,
+  html[dir="rtl"] span,
+  html[dir="rtl"] a,
+  html[dir="rtl"] label,
+  html[dir="rtl"] input,
+  html[dir="rtl"] textarea,
+  html[dir="rtl"] button {
+    line-height: 1.85;
+  }
+  /* Mirror icons that imply direction (chevrons/arrows) inside RTL */
+  html[dir="rtl"] .rtl-flip {
+    transform: scaleX(-1);
+  }
+  /* Override common text alignment utilities in RTL */
+  html[dir="rtl"] .text-left { text-align: right; }
+  html[dir="rtl"] .text-right { text-align: left; }
+}
+
+@utility container-page {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  max-width: 80rem;
+}
+
+@utility headline-xl {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4.75rem);
+  line-height: 0.95;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+@utility headline-lg {
+  font-family: var(--font-display);
+  font-size: clamp(1.875rem, 4vw, 3rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+@utility bg-gradient-hero {
+  background-image: var(--gradient-hero);
+}
+@utility bg-gradient-brand {
+  background-image: var(--gradient-brand);
+}
+@utility bg-gradient-red {
+  background-image: var(--gradient-red);
+}

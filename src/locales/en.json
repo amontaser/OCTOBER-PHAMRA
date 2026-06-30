@@ -1,0 +1,226 @@
+{
+  "brand": "October Pharma",
+  "nav": {
+    "home": "Home",
+    "who": "Who we are",
+    "products": "Products",
+    "leadership": "Leadership",
+    "news": "News",
+    "investor": "Investor Relations",
+    "contact": "Contact Us"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "readMore": "Read More",
+    "aboutUs": "Learn more about October Pharma",
+    "exploreProducts": "Explore our products",
+    "meetLeadership": "Meet our leadership team",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "back": "Back"
+  },
+  "hero": {
+    "slides": [
+      {
+        "title": "Quality You Trust, Care Patients Deserve.",
+        "body": "At October Pharma, we redefine excellence in healthcare. With decades of expertise and a deep commitment to scientific advancement, we develop trusted solutions that elevate patient care and support medical professionals worldwide. Every product we create is driven by innovation, integrity, and a mission to improve lives — today and for generations to come."
+      },
+      {
+        "title": "Committed to Better Health for Every Family",
+        "body": "At October Pharma, we are committed to building a healthier society. Every innovation we create supports families, strengthens communities, and makes quality healthcare accessible for everyone."
+      },
+      {
+        "title": "Healing Today, Innovating Tomorrow.",
+        "body": "At October Pharma, we strive to improve lives today while shaping the future of healthcare. Through advanced research, reliable medicines, and a commitment to continuous innovation, we deliver solutions that support better health, stronger protection, and a brighter tomorrow for every patient."
+      },
+      {
+        "title": "Quality Medicines, Trusted Worldwide.",
+        "body": "OP provides medicinal products to patients in more than 35 countries in Middle East, Africa, GCC, Eastern Europe, and Asia"
+      },
+      {
+        "title": "Pharma Expertise, Global Standards.",
+        "body": "With age comes wisdom, and the need for care. October Pharma provides advanced therapies that improve quality of life, manage chronic conditions, and support healthy aging."
+      }
+    ]
+  },
+  "who": {
+    "title": "Who We Are?",
+    "tagline": "We are October Pharma — partners in health, innovation, and community care.",
+    "about": {
+      "title": "About October Pharma",
+      "body": "October Pharma is a trusted name in Egypt's pharmaceutical industry, committed to delivering innovative, high-quality, and accessible healthcare solutions that improve lives."
+    },
+    "history": {
+      "title": "History of October Pharma",
+      "body": "Founded in 1987, October Pharma began its journey with a clear mission: to produce high-quality, affordable medicines that meet the healthcare needs of Egyptian patients."
+    },
+    "vision": {
+      "title": "Vision & Mission October Pharma",
+      "body": "October Pharma is a trusted Egyptian pharmaceutical company committed to improving lives through science, innovation, and quality."
+    },
+    "values": {
+      "title": "Our Values",
+      "items": [
+        {
+          "title": "Quality",
+          "body": "Uncompromising standards in every batch we produce."
+        },
+        {
+          "title": "Innovation",
+          "body": "Investing in research to bring tomorrow's therapies to patients today."
+        },
+        {
+          "title": "Trust",
+          "body": "Decades of reliability earned through consistent care."
+        },
+        {
+          "title": "Affordability",
+          "body": "Accessible medicine for every Egyptian family."
+        },
+        {
+          "title": "Community Care",
+          "body": "Programs and partnerships that strengthen public health."
+        }
+      ]
+    }
+  },
+  "products": {
+    "title": "Products",
+    "tagline": "Innovative medicines for healthier lives.",
+    "intro": "At October Pharma, we offer a wide portfolio of pharmaceutical products designed to address the diverse healthcare needs of patients across multiple therapeutic areas.",
+    "categories": [
+      {
+        "name": "Pharmaceutical Products",
+        "desc": "Prescription and OTC medicines spanning cardiology, endocrinology, neurology, and more."
+      },
+      {
+        "name": "Veterinary Products",
+        "desc": "Trusted animal-health formulations developed to the same standards as our human medicines."
+      },
+      {
+        "name": "Food Supplement Products",
+        "desc": "Nutritional support and wellness formulations for every stage of life."
+      },
+      {
+        "name": "Cosmeceutical Products",
+        "desc": "Dermatologically-tested skincare backed by pharmaceutical science."
+      }
+    ]
+  },
+  "chairman": {
+    "title": "CEO's Message",
+    "body": "At October Pharma, we have always believed that our true strength lies in our commitment to people — patients, healthcare professionals, partners, and our dedicated team.\n\nSince our establishment, we have set out on a mission not only to manufacture high-quality medicines, but to shape a better, healthier future for our society. With science as our foundation and integrity as our guide, we continue to invest in innovation, technology, and talent to deliver real impact in the lives of those we serve.\n\nAs the pharmaceutical industry evolves, we remain agile and ambitious — expanding our portfolio, enhancing our capabilities, and upholding the highest global standards in everything we do.\n\nOur journey is far from over. With pride in our roots and vision for the future, October Pharma will continue to grow as a trusted name in Egyptian and regional healthcare.\n\nWe thank you for your trust, and we look forward to a future built on healing, partnership, and progress.",
+    "signature": "Ahmed Abdelraouf Abou El-Hassan\nManaging Director (Executive)\nCEO'S – October Pharma"
+  },
+  "leadership": {
+    "title": "Leadership",
+    "subtitle": "Guiding innovation, shaping the future of healthcare.",
+    "intro": "At October Pharma, strong leadership is the foundation of our success. Guided by a clear vision and deep industry expertise, our leadership teams are committed to driving innovation, upholding the highest standards of ethics, and advancing healthcare across Egypt and the region.",
+    "board": "Board of Directors",
+    "executive": "Executive Committee"
+  },
+  "quality": {
+    "title": "Quality Assurance Backed by Global Standards",
+    "body": "Our facilities and processes are certified to international pharmaceutical standards, ensuring every product meets uncompromising criteria for safety, efficacy, and consistency."
+  },
+  "news": {
+    "title": "News",
+    "intro": [
+      "Stay up to date with the latest developments from October Pharma. From product launches and scientific conferences to community initiatives and strategic partnerships — this is where we share the milestones that shape our journey.",
+      "Whether it's a new treatment, a regulatory achievement, or a healthcare campaign, each update reflects our ongoing commitment to innovation, quality, and patient well-being.",
+      "Explore our news section to learn more about how October Pharma is making an impact — in Egypt and beyond."
+    ],
+    "items": [
+      {
+        "date": "June 6–9, 2024",
+        "title": "October Pharma at the African Health ExCon 2024",
+        "location": "Egypt International Exhibition Center (EIEC), Cairo",
+        "body": "October Pharma proudly participated in the second edition of the African Health ExCon — one of the largest healthcare exhibitions on the continent. Our team showcased key products and innovations across cardiology, endocrinology, and neurology."
+      },
+      {
+        "date": "March 2024",
+        "title": "Launch of the New Diabetes Line — Dexigliflozin Introduction",
+        "location": "Cairo Marriott Hotel",
+        "body": "October Pharma officially launched its new diabetes management product line with a scientific event introducing Dexigliflozin, a novel treatment offering multi-organ benefits for patients with type 2 diabetes."
+      },
+      {
+        "date": "December 2023",
+        "title": "R&D Collaboration Forum with Ain Shams University",
+        "location": "Ain Shams University, Cairo",
+        "body": "As part of its commitment to research and academic collaboration, October Pharma held a joint R&D forum with Ain Shams University's Faculty of Pharmacy, focused on pharmaceutical innovation in Egypt."
+      }
+    ]
+  },
+  "investor": {
+    "title": "Investor Relations",
+    "subtitle": "Connecting investors with clear insights, financial updates, and transparent communication.",
+    "intro": "October Pharma is committed to transparent and timely communication with its shareholders, analysts, and the broader investment community. Below you'll find a snapshot of the figures that define our scale, reach, and ongoing growth.",
+    "highlights": {
+      "title": "Financial & Operational Highlights",
+      "items": [
+        {
+          "label": "Annual Revenue",
+          "value": "EGP 1.2B",
+          "note": "FY 2024 (illustrative)"
+        },
+        {
+          "label": "Markets Served",
+          "value": "35+",
+          "note": "MENA, Africa, GCC, Eastern Europe, Asia"
+        },
+        {
+          "label": "Employees",
+          "value": "1,200+",
+          "note": "Across manufacturing, R&D, and commercial"
+        },
+        {
+          "label": "Years of Operation",
+          "value": "37+",
+          "note": "Founded 1987"
+        }
+      ]
+    },
+    "cta": "For investor inquiries, please contact our team."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're here to answer your questions and support your needs.",
+    "intro": "We'd love to hear from you. Whether you have an inquiry about our products, partnerships, or career opportunities — feel free to reach out through the following channels.",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "message": "Message",
+      "submit": "Submit Form",
+      "success": "Thanks — your message has been sent.",
+      "errors": {
+        "name": "Please enter your full name.",
+        "email": "Please enter a valid email address.",
+        "message": "Please enter a message."
+      }
+    },
+    "office": "Head Office",
+    "officeAddress": "October Pharma S.A.E\nFirst Industrial Zone, Plot #190\n6th of October City, Giza, Egypt",
+    "hours": "Business Hours",
+    "hoursValue": "Sunday – Thursday: 8:00 AM – 4:00 PM\n(Closed on Friday and Saturday)",
+    "email": "info@octoberpharma.com",
+    "website": "www.octoberpharma.com",
+    "phone": "+20 (2) 382-47231 / 382-47232",
+    "fax": "+20 (2) 382-47233"
+  },
+  "footer": {
+    "tagline": "The Future of Healing Starts Here",
+    "categories": "Categories",
+    "contact": "Contact Us",
+    "follow": "Follow us on",
+    "copyright": "© 2026 October Pharma. All rights reserved.",
+    "headOffice": "Head Office:",
+    "emailLabel": "Email:",
+    "websiteLabel": "Website:",
+    "phoneLabel": "Phone:",
+    "faxLabel": "Fax:",
+    "designedByPrefix": "Designed by",
+    "designedByName": "[CHM | Christine's Designs]",
+    "designedBySuffix": "& Developed by",
+    "period": "."
+  }
+}
